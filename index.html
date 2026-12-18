@@ -37,14 +37,27 @@
       .section { grid-template-columns: 1fr; gap: 22px; padding: 54px 0; }
       footer { flex-direction: column; }
     }
-  </style>
+      body { background: black; color: white; font-family: Arial, sans-serif; }
+    button, .button, .btn, .home, .social-link, .nav-links a, .topbar nav a {
+      display: inline-block;
+      background: black;
+      color: white;
+      border: 1px solid white;
+      border-radius: 0;
+      padding: 10px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: none;
+    }
+    button:hover, .button:hover, .btn:hover, .home:hover, .social-link:hover, .nav-links a:hover, .topbar nav a:hover { background: gray; color: white; transform: none; }
+</style>
 </head>
 <body>
   <header class="site-header">
     <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="https://creations.theegget.com/">Theegget Creations</a>
+      <a class="brand" href="https://creations.theegget.net/">Theegget Creations</a>
       <div class="nav-links">
-        <a href="https://creations.theegget.com/">Home</a>
+        <a href="https://creations.theegget.net/">Home</a>
         <a href="#about" aria-current="page">About</a>
       </div>
     </nav>
